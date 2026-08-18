@@ -1,0 +1,1 @@
+Initialisation du wiki. Le contenu reel est pousse par git juste apres.
