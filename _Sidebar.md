@@ -1,6 +1,6 @@
 ### le-cabinet
 
-- [[Home|Accueil]]
+- [[Accueil|Home]]
 - [[Installation]]
 - [[Les neuf rôles]]
 - [[La règle des chiffres]]
